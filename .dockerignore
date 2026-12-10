@@ -1,0 +1,55 @@
+# Git
+.git/
+.gitignore
+.github/
+
+# Python
+**/__pycache__/
+**/*.py[cod]
+**/*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Tests and coverage
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+
+# Ruff
+.ruff_cache/
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# Django
+**/db.sqlite3
+**/staticfiles/
+**/media/
+
+# Logs
+**/*.log
+logs/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Documentation
+README.md
+docs/
+
+# Docker
+Dockerfile
+.dockerignore
+docker-compose*.yml
+compose*.yaml
