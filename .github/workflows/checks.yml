@@ -21,7 +21,7 @@ jobs:
         run: cp .env.example .env
 
       - name: Teste
-        run: docker compose run -rm app python manage.py test
+        run: docker compose run --rm app python manage.py test
 
-      - name: Ruff 
+      - name: Ruff
         run: ruff format --check --diff
